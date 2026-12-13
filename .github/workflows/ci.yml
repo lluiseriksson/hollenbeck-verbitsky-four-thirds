@@ -60,6 +60,6 @@ jobs:
         run: |
           cd paper
           latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
-          if grep -E "Warning|Overfull|Underfull" main.log; then echo "LaTeX warnings"; exit 1; fi
+          if grep -E "Warning|pdfTeX warning|Overfull|Underfull" main.log; then echo "LaTeX warnings"; exit 1; fi
           if grep -nP "\x{2014}|\x{2013}" main.tex; then echo "unicode dash"; exit 1; fi
           if grep -n -- "--" main.tex; then echo "double hyphen"; exit 1; fi

@@ -25,12 +25,13 @@ cat /tmp/ym290_d.log
 if grep -qE "$FORBID_AX" /tmp/ym290_d.log; then echo "forbidden axiom"; exit 1; fi
 NTH=$(grep -c '^#print axioms' lean/axioms_check.lean.in)
 NOUT=$(grep -cE "does not depend on any axioms|depends on axioms: \[(propext|Quot\.sound|propext, Quot\.sound)\]" /tmp/ym290_d.log || true)
+NFREE=$(grep -c "does not depend on any axioms" /tmp/ym290_d.log || true)
 test "$NTH" -eq "$NOUT"
-echo "Lean OK: $NTH theorems, axioms within {propext, Quot.sound}"
+echo "Lean OK: $NTH theorems, axioms within {propext, Quot.sound} ($NFREE of them axiom free)"
 
 echo "== (e) paper"
 ( cd paper && latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex > /dev/null )
-if grep -E "Warning|Overfull|Underfull" paper/main.log; then echo "LaTeX warnings"; exit 1; fi
+if grep -E "Warning|pdfTeX warning|Overfull|Underfull" paper/main.log; then echo "LaTeX warnings"; exit 1; fi
 if grep -nP "\x{2014}|\x{2013}" paper/main.tex; then echo "unicode dash"; exit 1; fi
 if grep -n -- "--" paper/main.tex; then echo "double hyphen"; exit 1; fi
 echo "RUN_ALL_PASS"

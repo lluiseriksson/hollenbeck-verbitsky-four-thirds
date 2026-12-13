@@ -4,7 +4,7 @@
 \usepackage{booktabs}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage{microtype}
+\usepackage[expansion=false]{microtype}
 \usepackage[hidelinks]{hyperref}
 
 \newtheorem{theorem}{Theorem}[section]
@@ -36,7 +36,7 @@ is $2^{1/s}/(2\cos\frac{\pi}{2p})$. This was proved by Melentijevi\'c for $1<p\l
 
 \section{Introduction}
 
-For $f\in L^p(\T)$ with Fourier series $\sum_{n\in\mathbb Z}\hat f(n)\zeta^n$ let $P_+f=\sum_{n\ge0}\hat f(n)\zeta^n$ and $P_-f=f-P_+f=\sum_{n<0}\hat f(n)\zeta^n$. The norm of $P_+$ on $L^p(\T)$ is $1/\sin\frac{\pi}{p}$; this was conjectured by Gohberg and Krupnik \cite{GK} and proved by Hollenbeck and Verbitsky \cite{HV00}, who in fact showed $\|\max(|P_+f|,|P_-f|)\|_p\le \|f\|_p/\sin\frac{\pi}{p}$ by the method of plurisubharmonic minorants. In \cite{HV10} they considered the whole scale
+For $f\in L^p(\T)$ with Fourier series $\sum_{n\in\mathbb Z}\hat f(n)\zeta^n$ let $P_+f=\sum_{n\ge0}\hat f(n)\zeta^n$ and $P_-f=f-P_+f=\sum_{n<0}\hat f(n)\zeta^n$. The norm of $P_+$ on $L^p(\T)$ is $1/\sin\frac{\pi}{p}$; this was conjectured by Gohberg and Krupnik \cite{GK} and proved by Hollenbeck and Verbitsky \cite{HV00}, who in fact showed $\|\max(|P_+f|,|P_-f|)\|_p\le \|f\|_p/\sin\frac{\pi}{p}$ for $1<p\le2$ by the method of plurisubharmonic minorants; the case $p>2$ of this stronger inequality is in \cite{HV10}. In \cite{HV10} they considered the whole scale
 \begin{equation}\label{eq:HV}
 \big\| (|P_+f|^s+|P_-f|^s)^{1/s}\big\|_{L^p(\T)}\le A_{p,s}\,\|f\|_{L^p(\T)},\qquad 1<p<\infty,\ 0<s<\infty,
 \end{equation}
@@ -50,7 +50,7 @@ A_{p,s}&=\frac{2^{1/s}}{2\sin\frac{\pi}{2p}}\qquad (2<p<\infty,\ 0<s<\csc^2\tfra
 \end{align*}
 \end{conjecture}
 
-The constant comes from real valued $f$, for which the best constant is known for all $s$ by Verbitsky's theorem \cite{Ve}. The conjecture was proved for $s=2$ by Kalaj \cite{Ka}, in several ranges by Melentijevi\'c and Markovi\'c \cite{MM}, for all $p\ge2$ and for $1<p\le 4/3$, $s\le\sec^2\frac{\pi}{2p}$ by Melentijevi\'c \cite{Me}, who also showed that $\sec^2\frac{\pi}{2p}$ is the sharp cutoff in that range, and for $4/3<p<2$, $s\le p/(p-1)$ by Jaguzovi\'c \cite{Ja}. Jaguzovi\'c writes that the range $s\le p/(p-1)$ is the best possible for the minorant used, and that he believes the conjecture to be true. The only open case was therefore $4/3<p<2$ and $p/(p-1)<s<\sec^2\frac{\pi}{2p}$. We settle it: the conjecture fails there for every $p$, and we determine exactly where the conjectured constant is correct.
+The constant comes from real valued $f$, for which the best constant is known for all $s$ by Verbitsky's theorem \cite{Ve}. The conjecture was proved for $s=2$ by Kalaj \cite{Ka}, in several ranges by Melentijevi\'c and Markovi\'c \cite{MM}, for all $p\ge2$ and for $1<p\le 4/3$, $s\le\sec^2\frac{\pi}{2p}$ by Melentijevi\'c \cite{Me}, who also showed that $\sec^2\frac{\pi}{2p}$ is the sharp cutoff in that range, and for $4/3<p<2$, $s\le p/(p-1)$ by Jaguzovi\'c \cite{Ja}. Jaguzovi\'c writes that the range $s\le p/(p-1)$ is the best possible for his method of proving the underlying elementary inequality, and that he believes the conjecture to be true. The only open case was therefore $4/3<p<2$ and $p/(p-1)<s<\sec^2\frac{\pi}{2p}$. We settle it: the conjecture fails there for every $p$, and we determine exactly where the conjectured constant is correct.
 
 \subsection{Notation}
 Throughout, $1<p\le2$, $s>0$, $\rho=p/2$ and
@@ -69,7 +69,7 @@ This is the function of \cite[(2)]{Ja} and \cite[(17)]{Me}. We write $\mathrm{HV
 Let $1<p\le 2$ and $s>0$. Then $\mathrm{HV}_{p,s}$ holds if and only if $\Phi_{p,s}(r,t)\ge0$ for all $0\le r\le1$ and $0\le t\le\pi$.
 \end{theorem}
 
-The implication from $\Phi_{p,s}\ge0$ to $\mathrm{HV}_{p,s}$ is the minorant method of \cite{Me,Ja}. The new part is the converse: no other plurisubharmonic minorant, however complicated, can do better than the minorant $\tau_p\,\mathrm{Re}\,(zw)^{p/2}$.
+The implication from $\Phi_{p,s}\ge0$ to $\mathrm{HV}_{p,s}$ is the minorant method of \cite{Me,Ja}. The new part is the converse: no other plurisubharmonic minorant, however complicated, can do better than the minorant $\tau_p\,\mathrm{Re}\,(zw)^{p/2}$. In fact the proof shows that $\mathrm{HV}_{p,s}$, the existence of a plurisubharmonic minorant of the function $G$ in \eqref{eq:G} that is not identically $-\infty$, and $\Phi_{p,s}\ge0$ are all equivalent; $\mathrm{HV}_{p,s}$ enters only to guarantee that the largest minorant is not identically $-\infty$.
 
 \begin{theorem}[failure of the conjecture]\label{thm:B}
 For every $p\in(4/3,2)$ there is $\varepsilon>0$ such that $\mathrm{HV}_{p,s}$ fails for all $s>\sigma(p)-\varepsilon$. In particular Conjecture~\ref{conj} is false for every $p\in(4/3,2)$.
@@ -89,7 +89,7 @@ Theorem~\ref{thm:B} is driven by a single number. At $s=\sigma(p)$ the second or
 \[
 Q(p)=-\frac{\rho\,\sin^2\frac{\pi}{2p}}{16\cos^4\frac{\pi}{2p}}\left(\frac{\cos\frac{\pi}{p}}{6\cos^2\frac{\pi}{2p}}+\frac{(\rho-1)^2}{2(\rho-1)\sin^2\frac{\pi}{2p}-\cos\frac{\pi}{p}}\right).
 \]
-We show $Q(4/3)=0$, $Q<0$ on $(4/3,2)$ and $Q>0$ on $[4/3-1/25,4/3)$; for example $Q(3/2)=-3/32$. Thus the barrier $p=4/3$ in \cite{Me} is not an artefact of the method: it is exactly where the conjecture stops being true.
+We show $Q(4/3)=0$, $Q<0$ on $(4/3,2)$ and $Q>0$ on $[4/3-1/25,4/3)$; for example $Q(3/2)=-3/32$. Thus the barrier $p=4/3$ in \cite{Me} is not an artefact of the method: it is exactly where the conjecture stops being true. The coefficient $Q$ only governs the local mechanism near $(1,\pi/p)$ at $s=\sigma(p)$; for $s<\sigma(p)$ the first negativity of $\Phi_{p,s}$ can occur far from the touching point (for $p\ge1.7$ it occurs at $t=0$), so $s^*(p)$ is not determined by $Q$ alone.
 \end{remark}
 
 \begin{remark}
@@ -126,7 +126,7 @@ E_u(x)=\inf_{\varphi\in\mathcal A_x}\int_0^{2\pi}u(\varphi(e^{i\theta}))\,\frac{
 \]
 
 \begin{theorem}[Poletsky \cite{Po}, Bu and Schachermayer \cite{BS}; see also \cite{LS}]\label{thm:Pol}
-$E_u$ is either plurisubharmonic or identically $-\infty$, and it is the largest plurisubharmonic function on $\C^2$ that is $\le u$.
+$E_u$ is either plurisubharmonic or identically $-\infty$, and it is the largest plurisubharmonic function on $\C^2$ that is $\le u$. (Here $u$ is upper semicontinuous on the connected domain $\C^2$.)
 \end{theorem}
 
 \subsection{Trigonometrically convex functions}
@@ -156,11 +156,13 @@ where $h'(a+)=h'_+(a)$ and $h'(b-)=h'_-(b)$. For (a) take $a=\theta$, $b=\theta+
 \section{Proof of Theorem~\ref{thm:A}}
 
 \subsection{Sufficiency}
-This is the argument of \cite{Me,Ja}; we recall it. Let $E(z,w)=\tau_p\,|zw|^\rho\cos(\rho\arg(zw))$ with $\arg\in(-\pi,\pi]$. The function $V(\zeta)=|\zeta|^\rho\cos(\rho\arg\zeta)$ is harmonic off the negative axis; near the negative axis it is the maximum of the two harmonic branches of $\mathrm{Re}\,\zeta^\rho$ (because $0<\rho\le1$), and its circle means about $0$ are $r^\rho\sin(\rho\pi)/(\rho\pi)\ge0$. Hence $V$ is subharmonic on $\C$ and $E=\tau_pV(zw)$ is plurisubharmonic. By (S1), (S2) and \eqref{eq:GPhi}, $\Phi_{p,s}\ge0$ is equivalent to $G\ge E$ on $\{zw\ne0\}$, and $G(z,0)=G(0,z)=\Phi_{p,s}(0,0)\,|z|^p\ge0=E(z,0)$. Let $f$ be a trigonometric polynomial, $F_1=P_+f$ and $F_2=\overline{P_-f}$, both extended holomorphically to $\D$, with $F_2(0)=0$. Then $\xi\mapsto E(F_1(\xi),F_2(\xi))$ is subharmonic and
+This is the argument of \cite{Me,Ja}; we recall it. Let
+\[E(z,w)=\tau_p\,|zw|^\rho\cos(\rho\arg(zw)),\qquad \arg\in(-\pi,\pi].\] The function $V(\zeta)=|\zeta|^\rho\cos(\rho\arg\zeta)$ is harmonic off the negative axis; near the negative axis it is the maximum of the two harmonic branches of $\mathrm{Re}\,\zeta^\rho$ (because $0<\rho\le1$), and its circle means about $0$ are $r^\rho\sin(\rho\pi)/(\rho\pi)\ge0$. Hence $V$ is subharmonic on $\C$ and $E=\tau_pV(zw)$ is plurisubharmonic. By (S1), (S2) and \eqref{eq:GPhi}, $\Phi_{p,s}\ge0$ is equivalent to $G\ge E$ on $\{zw\ne0\}$, and $G(z,0)=G(0,z)=\Phi_{p,s}(0,0)\,|z|^p\ge0=E(z,0)$. Let $f$ be a trigonometric polynomial, $F_1=P_+f$ and $F_2=\overline{P_-f}$, both extended holomorphically to $\D$, with $F_2(0)=0$. Then $\xi\mapsto E(F_1(\xi),F_2(\xi))$ is subharmonic and
 \[
 \int_\T G(P_+f,\overline{P_-f})\,dm\ge\int_\T E(F_1,F_2)\,dm\ge E(F_1(0),0)=0 .
 \]
-For general $f\in L^p$ choose trigonometric polynomials $f_n\to f$ in $L^p$; since $P_\pm$ are bounded, a subsequence of $(P_+f_n,P_-f_n)$ converges almost everywhere and Fatou's lemma gives $\mathrm{HV}_{p,s}$ for $f$.
+For general $f\in L^p$ choose trigonometric polynomials $f_n\to f$ in $L^p$. Since $P_\pm$ are bounded on $L^p$, a subsequence of $(P_+f_n,P_-f_n)$ converges almost everywhere to $(P_+f,P_-f)$, and Fatou's lemma applied to the nonnegative functions $(|P_+f_n|^s+|P_-f_n|^s)^{p/s}$ gives
+\[\|(|P_+f|^s+|P_-f|^s)^{1/s}\|_p\le\liminf_{n\to\infty} A_{p,s}\|f_n\|_p=A_{p,s}\|f\|_p .\]
 
 \subsection{Necessity}
 Assume $\mathrm{HV}_{p,s}$. Let $E^*=E_G$ be the disc envelope of Theorem~\ref{thm:Pol}.
@@ -235,7 +237,7 @@ with $g(u)=3(1-uv)+v(1+uv)-v^2$. Hence, when $D>0$, $Q<0$ is equivalent to $g(u)
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:B}]
-Fix $p\in(4/3,2)$, let $s=\sigma(p)$ and $\delta(y)=-\frac{a}{2\mathcal A}y^2$. By Lemma~\ref{lem:taylor}, $\Psi(y,\pi/p+\delta(y))=\big(\mathcal A\frac{a^2}{4\mathcal A^2}-\frac{a^2}{2\mathcal A}+b\big)y^4+O(y^6)=Q\,y^4+O(y^6)$, which is negative for small $y\ne0$ by Lemma~\ref{lem:Q}. Fix such a $y_0>0$; then $r_0=e^{-y_0}\in(0,1)$, $t_0=\pi/p+\delta(y_0)\in(0,\pi)$ and $\Phi_{\sigma(p)}(r_0,t_0)<0$. As $s\mapsto\Phi_{p,s}(r_0,t_0)$ is continuous, $\Phi_{p,s}(r_0,t_0)<0$ for $s\in(\sigma(p)-\varepsilon,\sigma(p)]$. The power mean $((1+r^s)/2)^{1/s}$ is nondecreasing in $s$, so $\Phi_{p,s}$ is nonincreasing in $s$ and the inequality persists for $s>\sigma(p)$. Theorem~\ref{thm:A} shows that $\mathrm{HV}_{p,s}$ fails.
+Fix $p\in(4/3,2)$, let $s=\sigma(p)$ and $\delta(y)=-\frac{a}{2\mathcal A}y^2$. By Lemma~\ref{lem:taylor}, $\Psi(y,\pi/p+\delta(y))=\big(\mathcal A\frac{a^2}{4\mathcal A^2}-\frac{a^2}{2\mathcal A}+b\big)y^4+O(y^6)=Q\,y^4+O(y^6)$, which is negative for small $y\ne0$ by Lemma~\ref{lem:Q}. Fix such a $y_0>0$; then $r_0=e^{-y_0}\in(0,1)$, $t_0=\pi/p+\delta(y_0)\in(0,\pi)$ and $\Phi_{p,\sigma(p)}(r_0,t_0)<0$. As $s\mapsto\Phi_{p,s}(r_0,t_0)$ is continuous, $\Phi_{p,s}(r_0,t_0)<0$ for $s\in(\sigma(p)-\varepsilon,\sigma(p)]$. The power mean $((1+r^s)/2)^{1/s}$ is nondecreasing in $s$, so $\Phi_{p,s}$ is nonincreasing in $s$ and the inequality persists for $s>\sigma(p)$. Theorem~\ref{thm:A} shows that $\mathrm{HV}_{p,s}$ fails.
 \end{proof}
 
 \section{\texorpdfstring{The threshold $s^*(p)$}{The threshold s*(p)}}
@@ -288,10 +290,10 @@ The repository
 \item[(a)] \texttt{verify/verify\_zero\_float.py}: exact rational and $\mathbb Q(\sqrt2)$ arithmetic and Arb balls (python-flint, 256 bits), with an abstract syntax tree audit showing zero float literals, zero \texttt{float()} calls and no other imports. It checks the exact values at $p=3/2$ and $p=4/3$, the algebraic identities of Lemmas~\ref{lem:taylor} and \ref{lem:Q} at many rational points, the Taylor coefficients by Arb power series along the curves $\delta=\lambda y^2$ for nine values of $p$, the sign of $g$ and of $D$ on $[0,1/3]$, and the fourteen witnesses of Table~\ref{tab:star}.
 \item[(b)] \texttt{verify/hp\_check.py}: an independent 50 digit mpmath computation (numerical differentiation of $\Psi$, $Q(4/3)=0$ to 45 digits, the witnesses and the bracket for $s^*(3/2)$).
 \item[(c)] \texttt{pytest -W error}: tests including a symbolic (SymPy) derivation of Lemma~\ref{lem:taylor} for general $p$, and negative controls (the sign of $Q$ must flip below $4/3$, a one percent error in $b$ must be detected, the witnesses must not be negative at $s=p/(p-1)$).
-\item[(d)] Lean 4.36.0 with no imports: 29 kernel checked theorems with no axioms at all, covering the exact values $Q(3/2)=-3/32$, the $\mathbb Q(\sqrt2)$ identities at $p=4/3$, the polynomial identities of Lemma~\ref{lem:taylor}, and the rational arithmetic of the fourteen witness certificates.
-\item[(e)] This paper, which compiles without warnings.
+\item[(d)] Lean 4.36.0 with no imports: 29 kernel checked theorems; the audit admits only propext and Quot.sound, and in fact all 29 depend on no axioms at all, covering the exact values $Q(3/2)=-3/32$, the $\mathbb Q(\sqrt2)$ identities at $p=4/3$, the polynomial identities of Lemma~\ref{lem:taylor}, and the rational arithmetic of the fourteen witness certificates.
+\item[(e)] This paper, which compiles with no LaTeX, pdfTeX or hyperref warnings and no overfull or underfull boxes.
 \end{enumerate}
-The analytic parts (Theorem~\ref{thm:A}, Lemma~\ref{lem:trig} and the Taylor remainder argument) are proved in the text; Lean is used only for exact arithmetic.
+The analytic parts (Theorem~\ref{thm:A}, Lemma~\ref{lem:trig} and the Taylor remainder argument) are proved in the text; Lean is used only for exact arithmetic. The disproof is not constructive: it passes through the Poletsky envelope, and we do not exhibit an explicit function $f$ violating the conjectured inequality. Constructing such near extremal functions (necessarily complex valued and singular) is a natural complement.
 
 \begin{thebibliography}{99}
 \bibitem{BS} S. Q. Bu and W. Schachermayer, Approximation of Jensen measures by image measures under holomorphic functions and applications, \emph{Trans. Amer. Math. Soc.} 331 (1992), 585-608.
